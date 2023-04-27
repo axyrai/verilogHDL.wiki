@@ -10,7 +10,14 @@ Instruction Set Architecture= RISC
 The processor we will design is MIPS32.
 
 ## Overview of MIPS32
-
+* MIPS32 is a 32 bit processor.
+* It has 32 general purpose registers ranging from R0 to R31.
+* R0 is a special register that is hard-wired to zero.
+* R0 can be used as the target register for any instruction whose result is to be discarded.
+* R0 can also be used as a source when a zero value is needed.
+* MIPS32 has special purpose 32 bit program counter that points to the next instruction to be executed.
+* MIPS32 does not have flag registers like some other architectures.
+* MIPS32 has a very few addressing modes. They are register addressing mode, immediate addressing mode, base addressing mode and PC-relative addressing mode.
 
 processor name = MIPS32
 Overview of MIPS32 processor
