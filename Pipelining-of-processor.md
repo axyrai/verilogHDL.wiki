@@ -18,7 +18,8 @@ The processor we will design is MIPS32.
 * MIPS32 has special purpose 32 bit program counter that points to the next instruction to be executed.
 * MIPS32 does not have flag registers like some other architectures.
 * MIPS32 has a very few addressing modes. They are register addressing mode, immediate addressing mode, base addressing mode and PC-relative addressing mode.
-* Only LOAD and STORE instructions can access memory, other instructions
+* Only LOAD and STORE instructions can access memory, other instructions can access only registers.
+
 
 processor name = MIPS32
 Overview of MIPS32 processor
