@@ -20,6 +20,24 @@ The processor we will design is MIPS32.
 * MIPS32 has a very few addressing modes. They are register addressing mode, immediate addressing mode, base addressing mode and PC-relative addressing mode.
 * Only LOAD and STORE instructions can access memory, other instructions can access only registers.
 
+## Addressing modes
+MIPS32 architecture has four addressing modes: register addressing mode, immediate addressing mode, base addressing mode, and PC-relative addressing mode
+
+### Register Addressing Mode
+* Register addressing is the simplest addressing mode.
+* In this Addressing mode both the source and destination operands are registers.
+* Due to both being registers the instructions are executed much faster compared to other addressing modes.
+* The number of registers are limited as there are only 32 registers.
+* Example ADD R1,R2,R3
+// ADD IMAGE  
+
+### Immediate Addressing Mode
+* Immediate addressing mode is used when the operand is a constant value and no memory access is required.
+* In immediate addressing mode the operand is a constant value that is included in the instruction itself.
+
+
+
+
 
 processor name = MIPS32
 Overview of MIPS32 processor
