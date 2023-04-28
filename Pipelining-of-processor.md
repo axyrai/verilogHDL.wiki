@@ -34,10 +34,21 @@ MIPS32 architecture has four addressing modes: register addressing mode, immedia
 ### Immediate Addressing Mode
 * Immediate addressing mode is used when the operand is a constant value and no memory access is required.
 * In immediate addressing mode the operand is a constant value that is included in the instruction itself.
+* It is useful in loading constants to into register or while performing arithmetic operations on constants.
+* The constant value is sign-extended to 32 bits and used as the operand.
+* Example ADDI R1,R2,25
+// ADD IMAGE
 
+### Base Addressing Mode
+* Base addressing mode in MIPS32 is used to obtain the effective address of the operand.
+* This is done by adding the content of the base register with the address part of the instruction.
+* The base addressing mode is used when the operand is located in memory, and the address of the operand is calculated by adding a constant value to the contents of a register.
+* The base addressing mode is useful for accessing arrays and other data structures that are stored in memory.
+* Example LW R2,124(R8)
+// ADD IMAGE
 
-
-
+### PC Relative Addressing Mode
+*
 
 processor name = MIPS32
 Overview of MIPS32 processor
