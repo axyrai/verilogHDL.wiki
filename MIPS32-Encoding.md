@@ -3,7 +3,7 @@ There are 3 types of instructions in MIPS32.They are as follows.
 2. I-Type (Immediate)
 3. J-Type (Jump)
 
-## R-type
+## R-type Encoding
 These type of instructions can have 3 register operands. There are 2 sources and a destination register. These are 32 bits long.
 
 // add image
@@ -33,3 +33,41 @@ Some of the operations and their opcodes are given below.
 * Bits ranging from 20 to 16 are the source register 2.
 * These are 5 bit values.
 * It can have 2^5=32 different values as there are 32 registers in MIPS32.
+
+### **rd**
+* Bits ranging from 15 to 11 are the destination register.
+* These are 5 bit values.
+* It can have 2^5=32 different values as there are 32 registers in MIPS32.
+
+### **shamt**
+* shamt stands for shift amount.
+* Bits ranging from 10 to 6 are the shift amount.
+* There can be a maximum shift of 2^5=32 bits.
+
+### **funct**
+* Bits ranging from 5 to 0 is the Opcode extension.
+* It is used in cases where there are different functions for the same opcode.
+
+
+An example of R-Type Instruction is SUB R5,R12,R25
+// add image
+
+## I-type Encoding
+These type of instructions can have 2 register operands and an immediate value. These instructions are 32 bits long.
+// add img
+
+### **Opcode**
+* Bits ranging 31 to 26 are the opcode.
+* These are 6 bits long.
+* It has 2^6= 64 possible variations for opcodes.
+Some of the operations and their opcodes are given below.
+
+| Opcode  | Operation |
+| ------------- | ------------- |
+| 001000  | LW |
+| 001001 | SW |
+| 001010 | ADDI |
+| 001011 | SUBI |
+| 001100 | SLTI |
+| 001101 | BNEQZ |
+| 001110 | BEQZ |
