@@ -48,8 +48,10 @@ MIPS32 architecture has four addressing modes: register addressing mode, immedia
 // ADD IMAGE
 
 ### PC Relative Addressing Mode
-*
-
+* PC relative addressing mode is a memory addressing mode used by computer processors where the address of an operand is calculated as the sum of a program counter (PC) value and an offset value.
+* It is a way of specifying memory addresses relative to the current position of the program counter.
+* Example BGT R2,R0,2000
+// ADD IMAGE
 processor name = MIPS32
 Overview of MIPS32 processor
 
