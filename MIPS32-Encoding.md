@@ -71,3 +71,32 @@ Some of the operations and their opcodes are given below.
 | 001100 | SLTI |
 | 001101 | BNEQZ |
 | 001110 | BEQZ |
+
+### **rs**
+* Bits ranging from 25 to 21 are the source  register.
+* These are 5 bit values.
+* It can have 2^5=32 different values as there are 32 registers in MIPS32.
+
+### **rt**
+* Bits ranging from 20 to 16 are the destination register.
+* These are 5 bit values.
+* It can have 2^5=32 different values as there are 32 registers in MIPS32.
+
+### **Immediate data**
+* Bits ranging from 15 to 0 are the constant or address.
+* It is 16 bit data.
+* Usually sign extending is used to make the address 16 bits.
+* Sign extending is adding zeroes to the MSB.
+
+// example 
+
+## J-type Encoding
+These type of instructions that are used for unconditional jumps.
+// add img
+
+### **Opcode**
+* Bits ranging 31 to 26 are the opcode.
+* These are 6 bits long.
+* It has 2^6= 64 possible variations for opcodes.
+Some of the operations and their opcodes are given below.
+
