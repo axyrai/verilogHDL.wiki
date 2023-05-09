@@ -95,8 +95,18 @@ These type of instructions that are used for unconditional jumps.
 // add img
 
 ### **Opcode**
-* Bits ranging 31 to 26 are the opcode.
+* Bits ranging from 31 to 26 are the opcode.
 * These are 6 bits long.
 * It has 2^6= 64 possible variations for opcodes.
-Some of the operations and their opcodes are given below.
+* There are 2 variation of jump instructions.
+  * j ( jump to loop )
+  * jal ( jump and link to loop )
+
+### **Address**
+* Bits ranging from 25 to 0 is the jump address.
+* This is 26 bit long.
+* It will store the address that is used along with the jump instruction.
+
+//example
+ 
 
