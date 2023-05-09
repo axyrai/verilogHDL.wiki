@@ -29,7 +29,8 @@ MIPS32 architecture has four addressing modes: register addressing mode, immedia
 * Due to both being registers the instructions are executed much faster compared to other addressing modes.
 * The number of registers are limited as there are only 32 registers.
 * Example ADD R1,R2,R3
-// ADD IMAGE  
+
+_This instruction will add the contents of register R2 and R3 and store it in R3._
 
 ### Immediate Addressing Mode
 * Immediate addressing mode is used when the operand is a constant value and no memory access is required.
@@ -37,7 +38,8 @@ MIPS32 architecture has four addressing modes: register addressing mode, immedia
 * It is useful in loading constants to into register or while performing arithmetic operations on constants.
 * The constant value is sign-extended to 32 bits and used as the operand.
 * Example ADDI R1,R2,25
-// ADD IMAGE
+
+_This instruction will add the immediate value of 25 to the value in register R2 and store the result in register R1._
 
 ### Base Addressing Mode
 * Base addressing mode in MIPS32 is used to obtain the effective address of the operand.
@@ -45,13 +47,16 @@ MIPS32 architecture has four addressing modes: register addressing mode, immedia
 * The base addressing mode is used when the operand is located in memory, and the address of the operand is calculated by adding a constant value to the contents of a register.
 * The base addressing mode is useful for accessing arrays and other data structures that are stored in memory.
 * Example LW R2,124(R8)
-// ADD IMAGE
+
+_This instruction will load the value from memory at the address R8+128 and the stores it in register R2._
 
 ### PC Relative Addressing Mode
 * PC relative addressing mode is a memory addressing mode used by computer processors where the address of an operand is calculated as the sum of a program counter (PC) value and an offset value.
 * It is a way of specifying memory addresses relative to the current position of the program counter.
 * Example BGT R2,R0,2000
-// ADD IMAGE
+
+_This instruction will branch to the instruction at memory address 2000 if the value at register R2 is greater than value at register R0_
+
 processor name = MIPS32
 Overview of MIPS32 processor
 
